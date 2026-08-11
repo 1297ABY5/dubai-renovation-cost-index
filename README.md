@@ -1,6 +1,10 @@
 # Dubai Renovation Cost Index (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21890421.svg)](https://doi.org/10.5281/zenodo.21890421)
+
 Open dataset: villa renovation costs in **AED per sqft** across **95 Dubai communities** — cosmetic, mid-range and luxury tiers, plus full-villa renovation ranges, developer, typical villa age and plot sizes per community.
+
+**Cite this dataset:** First Unicorn Interiors (2026). *Dubai Renovation Cost Index 2026*. Zenodo. https://doi.org/10.5281/zenodo.21890421
 
 Compiled and maintained by [First Unicorn Interiors](https://www.firstunicorninteriors.com/), a Dubai renovation contractor, from 800+ completed projects and current supplier/labour pricing. Updated quarterly.
 
