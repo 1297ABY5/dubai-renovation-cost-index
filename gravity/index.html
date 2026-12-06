@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Renovation estimate from the December 2026 cost index</title>
+<link rel="canonical" href="https://1297aby5.github.io/dubai-renovation-cost-index/gravity/">
+<meta name="description" content="Multiply a published Dubai renovation cost band by an area. Indicative. Not a quotation.">
+<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:2rem auto;padding:0 1rem;line-height:1.5} label{display:block;margin:.4rem 0} input,select,button{font:inherit;padding:.3rem}</style>
+</head>
+<body>
+<p><a href="../">Dubai Renovation Cost Index 2026</a></p>
+<h1>Estimate from the published bands</h1>
+<p>This multiplies the December 2026 AED-per-sqft band by the area you enter. It does not look at a villa, and it is not a fixed quotation. VAT is excluded.</p>
+<form id="f">
+  <label>Community <input name="community" value="Palm Jumeirah" required></label>
+  <label>Area, square feet <input name="sqft" type="number" min="1" value="3500" required></label>
+  <label>Tier
+    <select name="tier"><option value="cosmetic">Cosmetic</option><option value="mid" selected>Mid-range</option><option value="luxury">Luxury</option></select>
+  </label>
+  <button>Calculate</button>
+</form>
+<p id="out"></p>
+<p>Other ways to use the same engine: <a href="UnicornRenovation.gs">Google Sheets functions</a>, <a href="../mcp/server.py">MCP server</a>, <a href="../wordpress/unicorn-renovation/unicorn-renovation.php">WordPress plugin</a>, <a href="renovation-quote.schema.json">quote format</a>, <a href="approvals.json">published approval notes</a>, <a href="knowledge-graph.jsonld">community graph</a>.</p>
+<script src="engine.js"></script>
+<script>
+document.getElementById("f").addEventListener("submit", function (event) {
+  event.preventDefault();
+  var data = new FormData(event.target);
+  UnicornRenovation.load().then(function (index) {
+    var result = UnicornRenovation.estimate(index, data.get("community"), data.get("sqft"), data.get("tier"));
+    var out = document.getElementById("out");
+    if (!result.ok) { out.textContent = result.error; return; }
+    out.textContent = result.community + ": AED " + result.total_aed.low.toLocaleString() + "–" + result.total_aed.high.toLocaleString() + ". " + result.methodology + " " + result.source;
+  });
+});
+</script>
+</body>
+</html>

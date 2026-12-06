@@ -1,0 +1,2847 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Dubai renovation community graph, December 2026",
+  "description": "Communities, the developer and approval note already published, and the published mid-range cost band. No new prices and no new regulations.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "creator": {
+    "@type": "Organization",
+    "name": "First Unicorn Interiors",
+    "url": "https://www.firstunicorninteriors.com/"
+  },
+  "isBasedOn": [
+    "https://www.firstunicorninteriors.com/llms-full-communities.txt",
+    "https://doi.org/10.5281/zenodo.21890421"
+  ],
+  "hasPart": [
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/arabian-ranches/#place",
+      "name": "Arabian Ranches",
+      "url": "https://www.firstunicorninteriors.com/areas/arabian-ranches/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Emaar"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Emaar Community Management + Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–8,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "420–630"
+        }
+      ],
+      "sameAs": "https://www.wikidata.org/wiki/Q2610894"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/arabian-ranches-2/#place",
+      "name": "Arabian Ranches 2",
+      "url": "https://www.firstunicorninteriors.com/areas/arabian-ranches-2/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Emaar"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Emaar Community Management + Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–8,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "420–630"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/arabian-ranches-3/#place",
+      "name": "Arabian Ranches 3",
+      "url": "https://www.firstunicorninteriors.com/areas/arabian-ranches-3/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Emaar"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Emaar Community Management + Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–8,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "400–600"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/emirates-hills/#place",
+      "name": "Emirates Hills",
+      "url": "https://www.firstunicorninteriors.com/areas/emirates-hills/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Emaar"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Emaar / Montgomerie community + Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 5,000–15,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "500–750"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/dubai-hills/#place",
+      "name": "Dubai Hills Estate",
+      "url": "https://www.firstunicorninteriors.com/areas/dubai-hills/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Emaar and Meraas (joint venture)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Emaar / Dubai Hills design committee + Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 3,000–10,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "460–690"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/palm-jumeirah/#place",
+      "name": "Palm Jumeirah",
+      "url": "https://www.firstunicorninteriors.com/areas/palm-jumeirah/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Nakheel"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Trakhees (PCFC) — not Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 8,000–25,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "560–840"
+        }
+      ],
+      "sameAs": "https://www.wikidata.org/wiki/Q277294"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/al-barari/#place",
+      "name": "Al Barari",
+      "url": "https://www.firstunicorninteriors.com/areas/al-barari/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Al Barari Developers"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Al Barari Community + Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 5,000–15,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "540–810"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/jumeirah-golf-estates/#place",
+      "name": "Jumeirah Golf Estates",
+      "url": "https://www.firstunicorninteriors.com/areas/jumeirah-golf-estates/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Wasl"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "JGE Community Management + Trakhees (PCFC)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 4,000–12,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "480–720"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/district-one/#place",
+      "name": "District One",
+      "url": "https://www.firstunicorninteriors.com/areas/district-one/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Meydan"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Meydan Community Management + DDA"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 5,000–15,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "520–780"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/tilal-al-ghaf/#place",
+      "name": "Tilal Al Ghaf",
+      "url": "https://www.firstunicorninteriors.com/areas/tilal-al-ghaf/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Majid Al Futtaim"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "MAF Community Management + Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 3,000–10,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "480–720"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/damac-hills/#place",
+      "name": "DAMAC Hills",
+      "url": "https://www.firstunicorninteriors.com/areas/damac-hills/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "DAMAC"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "DAMAC Community Management + Dubai Development Authority (DDA)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 3,000–10,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "440–660"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/damac-lagoons/#place",
+      "name": "DAMAC Lagoons",
+      "url": "https://www.firstunicorninteriors.com/areas/damac-lagoons/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "DAMAC"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "DAMAC Community Management + the Dubai building-permit authority for the plot"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–7,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "380–570"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/jumeirah-islands/#place",
+      "name": "Jumeirah Islands",
+      "url": "https://www.firstunicorninteriors.com/areas/jumeirah-islands/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Nakheel"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Nakheel Community Management + Trakhees (PCFC)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 4,000–12,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "500–750"
+        }
+      ],
+      "sameAs": "https://www.wikidata.org/wiki/Q1713201"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/jumeirah-park/#place",
+      "name": "Jumeirah Park",
+      "url": "https://www.firstunicorninteriors.com/areas/jumeirah-park/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Nakheel"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Nakheel Community Management + Trakhees (PCFC)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,500–9,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "460–690"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/springs-meadows/#place",
+      "name": "The Springs",
+      "url": "https://www.firstunicorninteriors.com/areas/springs-meadows/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Emaar"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Emaar Community Management + Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–6,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "400–600"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/ajman-uptown/#place",
+      "name": "Ajman Uptown",
+      "url": "https://www.firstunicorninteriors.com/areas/ajman-uptown/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Ajman",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Sweet Homes Group"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Ajman Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 1,500–5,000"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/al-ain-villas/#place",
+      "name": "Al Ain",
+      "url": "https://www.firstunicorninteriors.com/areas/al-ain-villas/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Abu Dhabi",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Private plots / Al Ain Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Al Ain City Municipality (Department of Municipalities and Transport)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–9,000"
+        }
+      ],
+      "sameAs": "https://www.wikidata.org/wiki/Q234600"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/al-barsha-mirdif/#place",
+      "name": "Al Barsha",
+      "url": "https://www.firstunicorninteriors.com/areas/al-barsha-mirdif/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Private plots / Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–9,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "420–630"
+        }
+      ],
+      "sameAs": "https://www.wikidata.org/wiki/Q3545254"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/al-furjan/#place",
+      "name": "Al Furjan",
+      "url": "https://www.firstunicorninteriors.com/areas/al-furjan/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Nakheel"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Nakheel Community Management + Trakhees"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–7,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "400–600"
+        }
+      ],
+      "sameAs": "https://www.wikidata.org/wiki/Q4703844"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/al-hamra-village/#place",
+      "name": "Al Hamra Village",
+      "url": "https://www.firstunicorninteriors.com/areas/al-hamra-village/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Ras Al Khaimah",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Al Hamra"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "RAK Municipality + Al Hamra community"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–8,000"
+        }
+      ],
+      "sameAs": "https://www.wikidata.org/wiki/Q1660138"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/al-khawaneej/#place",
+      "name": "Al Khawaneej",
+      "url": "https://www.firstunicorninteriors.com/areas/al-khawaneej/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Private plots / Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–10,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "440–660"
+        }
+      ],
+      "sameAs": "https://www.wikidata.org/wiki/Q115658503"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/al-marjan-island/#place",
+      "name": "Al Marjan Island",
+      "url": "https://www.firstunicorninteriors.com/areas/al-marjan-island/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Ras Al Khaimah",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Marjan / RAK"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "RAK Municipality + Marjan authority"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,500–9,000"
+        }
+      ],
+      "sameAs": "https://www.wikidata.org/wiki/Q4704385"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/al-mizhar/#place",
+      "name": "Al Mizhar",
+      "url": "https://www.firstunicorninteriors.com/areas/al-mizhar/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Private plots / Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–10,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "440–660"
+        }
+      ],
+      "sameAs": "https://www.wikidata.org/wiki/Q4117476"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/al-rashidiya/#place",
+      "name": "Al Rashidiya",
+      "url": "https://www.firstunicorninteriors.com/areas/al-rashidiya/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Private plots / Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–9,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "400–600"
+        }
+      ],
+      "sameAs": "https://www.wikidata.org/wiki/Q4119925"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/al-safa/#place",
+      "name": "Al Safa",
+      "url": "https://www.firstunicorninteriors.com/areas/al-safa/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Private plots / Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 3,000–10,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "460–690"
+        }
+      ],
+      "sameAs": "https://www.wikidata.org/wiki/Q4117136"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/al-warqaa/#place",
+      "name": "Al Warqaa",
+      "url": "https://www.firstunicorninteriors.com/areas/al-warqaa/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Private plots / Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–9,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "420–630"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/al-zahia/#place",
+      "name": "Al Zahia",
+      "url": "https://www.firstunicorninteriors.com/areas/al-zahia/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Sharjah",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Majid Al Futtaim / Sharjah Holding"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Sharjah Municipality + community management"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–8,000"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/al-zorah/#place",
+      "name": "Al Zorah",
+      "url": "https://www.firstunicorninteriors.com/areas/al-zorah/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Ajman",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Al Zorah Development Company (Government of Ajman and Solidere International)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Ajman Municipality + Al Zorah authority"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,500–9,000"
+        }
+      ],
+      "sameAs": "https://www.wikidata.org/wiki/Q60747566"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/aljada/#place",
+      "name": "Aljada",
+      "url": "https://www.firstunicorninteriors.com/areas/aljada/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Sharjah",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Arada"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Sharjah Municipality + Arada community"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–7,000"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/culture-village/#place",
+      "name": "Culture Village (Jaddaf)",
+      "url": "https://www.firstunicorninteriors.com/areas/culture-village/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Dubai Holding"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Dubai Development Authority (DDA)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,500–9,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "420–630"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/damac-hills-2/#place",
+      "name": "DAMAC Hills 2",
+      "url": "https://www.firstunicorninteriors.com/areas/damac-hills-2/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "DAMAC"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "DAMAC Community Management + the Dubai building-permit authority for the plot"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–7,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "360–540"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/damac-islands/#place",
+      "name": "DAMAC Islands",
+      "url": "https://www.firstunicorninteriors.com/areas/damac-islands/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "DAMAC"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "DAMAC Community Management + the Dubai building-permit authority for the plot"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–7,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "380–570"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/dubai-creek-harbour/#place",
+      "name": "Dubai Creek Harbour",
+      "url": "https://www.firstunicorninteriors.com/areas/dubai-creek-harbour/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Emaar"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Emaar Community Management + Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,500–8,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "440–660"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/dubai-investment-park/#place",
+      "name": "Dubai Investment Park",
+      "url": "https://www.firstunicorninteriors.com/areas/dubai-investment-park/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "DIP / Union Properties"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Dubai Development Authority (DDA)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–8,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "400–600"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/dubai-islands/#place",
+      "name": "Dubai Islands",
+      "url": "https://www.firstunicorninteriors.com/areas/dubai-islands/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Nakheel"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Nakheel + Trakhees (PCFC)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 4,000–12,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "500–750"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/dubai-land/#place",
+      "name": "Dubailand",
+      "url": "https://www.firstunicorninteriors.com/areas/dubai-land/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Dubai Properties / multiple"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Dubai Municipality / DDA (sub-community dependent)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 1,500–8,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "400–600"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/dubai-south/#place",
+      "name": "Dubai South",
+      "url": "https://www.firstunicorninteriors.com/areas/dubai-south/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Dubai South / Emaar"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Dubai Aviation City Corporation / Dubai South"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–8,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "360–540"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/dubai-sports-city/#place",
+      "name": "Dubai Sports City",
+      "url": "https://www.firstunicorninteriors.com/areas/dubai-sports-city/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Dubai Sports City"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Dubai Development Authority (DDA)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 1,500–6,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "400–600"
+        }
+      ],
+      "sameAs": "https://www.wikidata.org/wiki/Q910493"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/emaar-south/#place",
+      "name": "Emaar South",
+      "url": "https://www.firstunicorninteriors.com/areas/emaar-south/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Emaar"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Emaar Community Management + Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–6,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "380–570"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/expo-city/#place",
+      "name": "Expo City",
+      "url": "https://www.firstunicorninteriors.com/areas/expo-city/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Expo City Dubai"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Expo City Authority / Dubai South"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,500–9,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "420–630"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/falcon-city/#place",
+      "name": "Falcon City of Wonders",
+      "url": "https://www.firstunicorninteriors.com/areas/falcon-city/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Al Moosa Enterprises"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Dubai Development Authority (DDA)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–9,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "420–630"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/fujairah-hills/#place",
+      "name": "Fujairah",
+      "url": "https://www.firstunicorninteriors.com/areas/fujairah-hills/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Fujairah",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Private plots / Fujairah Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Fujairah Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 1,500–7,000"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/green-community/#place",
+      "name": "Green Community",
+      "url": "https://www.firstunicorninteriors.com/areas/green-community/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Properties Investment (Dubai Investments and Union Properties)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Dubai Development Authority (DDA)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–7,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "420–630"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/hadaeq-mbr/#place",
+      "name": "Hadaeq Sheikh Mohammed bin Rashid",
+      "url": "https://www.firstunicorninteriors.com/areas/hadaeq-mbr/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Dubai Municipality grant plots"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–9,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "440–660"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/jebel-ali/#place",
+      "name": "Jebel Ali",
+      "url": "https://www.firstunicorninteriors.com/areas/jebel-ali/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Nakheel / industrial + residential"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Trakhees (PCFC) / Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–9,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "400–600"
+        }
+      ],
+      "sameAs": "https://www.wikidata.org/wiki/Q665502"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/jebel-ali-village/#place",
+      "name": "Jebel Ali Village",
+      "url": "https://www.firstunicorninteriors.com/areas/jebel-ali-village/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Nakheel"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Nakheel + Trakhees (PCFC)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–8,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "400–600"
+        }
+      ],
+      "sameAs": "https://www.wikidata.org/wiki/Q1686086"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/jumeirah/#place",
+      "name": "Jumeirah",
+      "url": "https://www.firstunicorninteriors.com/areas/jumeirah/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Private freehold / Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 3,000–12,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "500–750"
+        }
+      ],
+      "sameAs": "https://www.wikidata.org/wiki/Q1142971"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/jumeirah-heights/#place",
+      "name": "Jumeirah Heights",
+      "url": "https://www.firstunicorninteriors.com/areas/jumeirah-heights/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Nakheel"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Nakheel + Trakhees (PCFC)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,500–8,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "440–660"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/jvc-jvt/#place",
+      "name": "Jumeirah Village (JVC & JVT)",
+      "url": "https://www.firstunicorninteriors.com/areas/jvc-jvt/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Nakheel"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Nakheel + Trakhees (PCFC)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 1,500–6,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "380–570"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/living-legends/#place",
+      "name": "Living Legends",
+      "url": "https://www.firstunicorninteriors.com/areas/living-legends/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Tanmiyat"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Dubai Development Authority (DDA)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–7,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "400–600"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/masaar/#place",
+      "name": "Masaar",
+      "url": "https://www.firstunicorninteriors.com/areas/masaar/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Sharjah",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Arada"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Sharjah Municipality + Arada community"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–7,000"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/mbr-city/#place",
+      "name": "MBR City",
+      "url": "https://www.firstunicorninteriors.com/areas/mbr-city/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Meydan / Sobha"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Meydan / Dubai Development Authority"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 4,000–12,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "500–750"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/meydan/#place",
+      "name": "Meydan",
+      "url": "https://www.firstunicorninteriors.com/areas/meydan/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Meydan"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Meydan Community Management + DDA"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 3,000–10,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "480–720"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/mina-al-arab/#place",
+      "name": "Mina Al Arab",
+      "url": "https://www.firstunicorninteriors.com/areas/mina-al-arab/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Ras Al Khaimah",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "RAK Properties"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "RAK Municipality + RAK Properties"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–8,000"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/mirdif/#place",
+      "name": "Mirdif",
+      "url": "https://www.firstunicorninteriors.com/areas/mirdif/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Private freehold / Dubai Municipality plots"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–9,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "400–600"
+        }
+      ],
+      "sameAs": "https://www.wikidata.org/wiki/Q645561"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/motor-city/#place",
+      "name": "Motor City",
+      "url": "https://www.firstunicorninteriors.com/areas/motor-city/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Union Properties"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Dubai Development Authority (DDA)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 1,500–6,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "380–570"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/mudon/#place",
+      "name": "Mudon",
+      "url": "https://www.firstunicorninteriors.com/areas/mudon/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Dubai Properties"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Dubai Properties Community + Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 1,500–6,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "380–570"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/mudon-al-ranim/#place",
+      "name": "Mudon Al Ranim",
+      "url": "https://www.firstunicorninteriors.com/areas/mudon-al-ranim/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Dubai Properties"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Dubai Properties Community + Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 1,500–5,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "340–510"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/muhaisnah/#place",
+      "name": "Muhaisnah",
+      "url": "https://www.firstunicorninteriors.com/areas/muhaisnah/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Private plots / Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–8,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "380–570"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/murooj-al-furjan/#place",
+      "name": "Murooj Al Furjan",
+      "url": "https://www.firstunicorninteriors.com/areas/murooj-al-furjan/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Nakheel"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Nakheel Community Management + Trakhees"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–7,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "400–600"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/nad-al-sheba/#place",
+      "name": "Nad Al Sheba",
+      "url": "https://www.firstunicorninteriors.com/areas/nad-al-sheba/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Nakheel / Meydan / private plots"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–9,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "440–660"
+        }
+      ],
+      "sameAs": "https://www.wikidata.org/wiki/Q4117066"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/nadd-al-hamar/#place",
+      "name": "Nadd Al Hamar",
+      "url": "https://www.firstunicorninteriors.com/areas/nadd-al-hamar/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Private plots / Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–9,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "400–600"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/palm-jebel-ali/#place",
+      "name": "Palm Jebel Ali",
+      "url": "https://www.firstunicorninteriors.com/areas/palm-jebel-ali/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Nakheel"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Trakhees (PCFC)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 8,000–25,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "540–810"
+        }
+      ],
+      "sameAs": "https://www.wikidata.org/wiki/Q2658546"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/pearl-jumeirah/#place",
+      "name": "Pearl Jumeirah",
+      "url": "https://www.firstunicorninteriors.com/areas/pearl-jumeirah/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Meraas"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Meraas community management + the Dubai building-permit authority for the plot"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 5,000–15,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "540–810"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/reem/#place",
+      "name": "Reem (Mira)",
+      "url": "https://www.firstunicorninteriors.com/areas/reem/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Emaar"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Emaar Community Management + Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 1,500–6,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "380–570"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/remraam/#place",
+      "name": "Remraam",
+      "url": "https://www.firstunicorninteriors.com/areas/remraam/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Dubai Properties"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Dubai Development Authority (DDA)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 1,500–5,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "320–480"
+        }
+      ],
+      "sameAs": "https://www.wikidata.org/wiki/Q7312218"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/serena/#place",
+      "name": "Serena",
+      "url": "https://www.firstunicorninteriors.com/areas/serena/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Dubai Properties"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Dubai Properties Community + Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 1,500–5,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "340–510"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/silicon-oasis/#place",
+      "name": "Dubai Silicon Oasis",
+      "url": "https://www.firstunicorninteriors.com/areas/silicon-oasis/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "DSOA"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Dubai Silicon Oasis Authority (DSOA)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–8,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "380–570"
+        }
+      ],
+      "sameAs": "https://www.wikidata.org/wiki/Q2839258"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/sobha-elwood/#place",
+      "name": "Sobha Elwood",
+      "url": "https://www.firstunicorninteriors.com/areas/sobha-elwood/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Sobha"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Sobha Community Management + DDA"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 3,000–9,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "460–690"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/sobha-hartland/#place",
+      "name": "Sobha Hartland",
+      "url": "https://www.firstunicorninteriors.com/areas/sobha-hartland/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Sobha"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Sobha Community Management + DDA"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 3,000–10,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "480–720"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/sobha-hartland-2/#place",
+      "name": "Sobha Hartland 2",
+      "url": "https://www.firstunicorninteriors.com/areas/sobha-hartland-2/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Sobha"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Sobha Community Management + DDA"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 3,000–10,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "480–720"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/sustainable-city/#place",
+      "name": "The Sustainable City",
+      "url": "https://www.firstunicorninteriors.com/areas/sustainable-city/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Diamond Developers"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Diamond Developers Community + DDA"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–7,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "400–600"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/the-heights/#place",
+      "name": "The Heights",
+      "url": "https://www.firstunicorninteriors.com/areas/the-heights/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Emaar"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Emaar Community Management + Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–7,000"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/the-lakes/#place",
+      "name": "The Lakes",
+      "url": "https://www.firstunicorninteriors.com/areas/the-lakes/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Emaar"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Emaar Community Management + Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–8,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "460–690"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/the-oasis/#place",
+      "name": "The Oasis",
+      "url": "https://www.firstunicorninteriors.com/areas/the-oasis/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Emaar"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Emaar Community Management + Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 5,000–15,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "520–780"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/the-sanctuary-mbr/#place",
+      "name": "The Sanctuary (MBR City)",
+      "url": "https://www.firstunicorninteriors.com/areas/the-sanctuary-mbr/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Ellington / Meydan"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Meydan + DDA"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 4,000–12,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "520–780"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/the-valley/#place",
+      "name": "The Valley",
+      "url": "https://www.firstunicorninteriors.com/areas/the-valley/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Emaar"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Emaar Community Management + Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–7,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "400–600"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/the-villa/#place",
+      "name": "The Villa",
+      "url": "https://www.firstunicorninteriors.com/areas/the-villa/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Dubai Properties"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Dubai Properties + Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–8,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "420–630"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/tilal-al-furjan/#place",
+      "name": "Tilal Al Furjan",
+      "url": "https://www.firstunicorninteriors.com/areas/tilal-al-furjan/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Nakheel"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Nakheel Community Management + Trakhees"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,500–8,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "420–630"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/tilal-city/#place",
+      "name": "Tilal City",
+      "url": "https://www.firstunicorninteriors.com/areas/tilal-city/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Sharjah",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Tilal Properties"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Sharjah Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–8,000"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/town-square/#place",
+      "name": "Town Square",
+      "url": "https://www.firstunicorninteriors.com/areas/town-square/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Nshama"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Nshama Community Management + Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 1,500–5,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "340–510"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/uaq-al-salam/#place",
+      "name": "Umm Al Quwain (Al Salam City)",
+      "url": "https://www.firstunicorninteriors.com/areas/uaq-al-salam/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Umm Al Quwain",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Private plots / UAQ Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Umm Al Quwain Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 1,500–6,000"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/umm-al-sheif/#place",
+      "name": "Umm Al Sheif",
+      "url": "https://www.firstunicorninteriors.com/areas/umm-al-sheif/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Private plots / Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 3,000–12,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "480–720"
+        }
+      ],
+      "sameAs": "https://www.wikidata.org/wiki/Q4117054"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/umm-suqeim/#place",
+      "name": "Umm Suqeim",
+      "url": "https://www.firstunicorninteriors.com/areas/umm-suqeim/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Private freehold / Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 3,000–12,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "500–750"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/victory-heights/#place",
+      "name": "Victory Heights",
+      "url": "https://www.firstunicorninteriors.com/areas/victory-heights/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Dubai Sports City"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Dubai Development Authority (DDA)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 2,000–8,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "420–630"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/villanova/#place",
+      "name": "Villanova",
+      "url": "https://www.firstunicorninteriors.com/areas/villanova/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Dubai Properties"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Dubai Properties Community + Dubai Municipality"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 1,500–6,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "360–540"
+        }
+      ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.firstunicorninteriors.com/areas/wadi-al-safa/#place",
+      "name": "Wadi Al Safa",
+      "url": "https://www.firstunicorninteriors.com/areas/wadi-al-safa/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Master developer",
+          "value": "Dubai Properties / multiple"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Approval authority",
+          "value": "Dubai Development Authority (DDA)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Indicative NOC fees or deposit",
+          "value": "AED 1,500–7,000"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Mid-range AED per sqft, December 2026",
+          "value": "380–570"
+        }
+      ]
+    }
+  ]
+}

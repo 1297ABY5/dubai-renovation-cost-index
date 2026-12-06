@@ -1,0 +1,9 @@
+{
+  "name": "dubai-renovation-cost",
+  "version": "2026.12.0",
+  "description": "Estimate a Dubai villa renovation from the published December 2026 cost bands. Indicative only.",
+  "main": "gravity/engine.js",
+  "homepage": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+  "license": "CC-BY-4.0",
+  "files": ["gravity/engine.js", "gravity/validate.js", "cost-index-2026.json"]
+}
