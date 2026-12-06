@@ -1,10 +1,10 @@
 {
   "@context": "https://schema.org",
   "@type": "Dataset",
-  "@id": "https://www.firstunicorninteriors.com/data/community-capsules.json",
+  "@id": "https://www.firstunicorninteriors.com/community-capsules.json",
   "name": "First Unicorn Interiors community capsules",
   "description": "Citeable JSON copy of the 87 community records already published in llms-full-communities.txt. No figure in this file was recalculated.",
-  "url": "https://www.firstunicorninteriors.com/data/community-capsules.json",
+  "url": "https://www.firstunicorninteriors.com/community-capsules.json",
   "isBasedOn": "https://www.firstunicorninteriors.com/llms-full-communities.txt",
   "creator": {
     "@type": "Organization",
