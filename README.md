@@ -38,3 +38,7 @@ Compiled and maintained by [First Unicorn Interiors](https://www.firstunicornint
 - Villa renovation guide: https://www.firstunicorninteriors.com/villa-renovation-dubai/
 - Fixed-price renovation packages: https://dubailuxrenovate.com/
 - Contact: info@unicornrenovations.com · +971 58 565 8002 (Dubai, UAE)
+
+## Community pages
+
+Link map only (no extra figures): [communities.md](communities.md). Each name points at the matching page on firstunicorninteriors.com. Cite the dataset, not this list, for any cost.

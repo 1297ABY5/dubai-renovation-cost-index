@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: Dubai Renovation Cost Index 2026
+message: If you use this dataset, please cite it as below.
+type: dataset
+authors:
+  - name: First Unicorn Interiors
+version: "2026"
+doi: 10.5281/zenodo.21890421
+url: https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/
+repository-code: https://github.com/1297ABY5/dubai-renovation-cost-index
+license: CC-BY-4.0
+date-released: "2026-12-06"
