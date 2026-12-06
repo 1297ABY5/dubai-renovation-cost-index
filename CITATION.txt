@@ -1,0 +1,9 @@
+Dubai Renovation Cost Index 2026
+First Unicorn Interiors
+Required credit if you republish any figure (CC BY 4.0):
+
+First Unicorn Interiors, Dubai Renovation Cost Index 2026.
+https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/
+
+Machine file: https://1297aby5.github.io/dubai-renovation-cost-index/cost-index-2026.json
+DOI: https://doi.org/10.5281/zenodo.21890421

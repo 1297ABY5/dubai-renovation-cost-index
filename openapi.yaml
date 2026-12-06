@@ -1,0 +1,40 @@
+openapi: 3.0.3
+info:
+  title: Dubai Renovation Cost Index 2026
+  version: "2026-12"
+  description: >
+    Read-only cost figures for Dubai villa communities. Figures are the
+    December 2026 vintage. Credit required under CC BY 4.0.
+  license:
+    name: CC BY 4.0
+    url: https://creativecommons.org/licenses/by/4.0/
+  contact:
+    name: First Unicorn Interiors
+    url: https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/
+servers:
+  - url: https://1297aby5.github.io/dubai-renovation-cost-index
+paths:
+  /cost-index-2026.json:
+    get:
+      summary: Full index as JSON
+      responses:
+        "200":
+          description: December 2026 index
+  /cost-index-2026.csv:
+    get:
+      summary: Full index as CSV
+      responses:
+        "200":
+          description: December 2026 index
+  /community-capsules.json:
+    get:
+      summary: Citeable community capsules
+      responses:
+        "200":
+          description: Capsules mirrored from the company site
+  /places.geojson:
+    get:
+      summary: Community points with coordinates
+      responses:
+        "200":
+          description: Only communities with a verified public place coordinate

@@ -1,0 +1,433 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.270555555556,
+          25.052222222222
+        ]
+      },
+      "properties": {
+        "name": "Arabian Ranches",
+        "wikidata": "Q2610894",
+        "mid_aed_per_sqft": [
+          420,
+          630
+        ],
+        "source": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+        "credit": "First Unicorn Interiors, Dubai Renovation Cost Index 2026"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.13444444444445,
+          25.11722222222222
+        ]
+      },
+      "properties": {
+        "name": "Palm Jumeirah",
+        "wikidata": "Q277294",
+        "mid_aed_per_sqft": [
+          560,
+          840
+        ],
+        "source": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+        "credit": "First Unicorn Interiors, Dubai Renovation Cost Index 2026"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.153680555556,
+          25.058
+        ]
+      },
+      "properties": {
+        "name": "Jumeirah Islands",
+        "wikidata": "Q1713201",
+        "mid_aed_per_sqft": [
+          500,
+          750
+        ],
+        "source": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+        "credit": "First Unicorn Interiors, Dubai Renovation Cost Index 2026"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.744722222222,
+          24.2075
+        ]
+      },
+      "properties": {
+        "name": "Al Ain",
+        "wikidata": "Q234600",
+        "mid_aed_per_sqft": null,
+        "source": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+        "credit": "First Unicorn Interiors, Dubai Renovation Cost Index 2026"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.195138888889,
+          25.111019444444
+        ]
+      },
+      "properties": {
+        "name": "Al Barsha",
+        "wikidata": "Q3545254",
+        "mid_aed_per_sqft": [
+          420,
+          630
+        ],
+        "source": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+        "credit": "First Unicorn Interiors, Dubai Renovation Cost Index 2026"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.78444444,
+          25.69222222
+        ]
+      },
+      "properties": {
+        "name": "Al Hamra Village",
+        "wikidata": "Q1660138",
+        "mid_aed_per_sqft": null,
+        "source": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+        "credit": "First Unicorn Interiors, Dubai Renovation Cost Index 2026"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.488737,
+          25.244046
+        ]
+      },
+      "properties": {
+        "name": "Al Khawaneej",
+        "wikidata": "Q115658503",
+        "mid_aed_per_sqft": [
+          440,
+          660
+        ],
+        "source": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+        "credit": "First Unicorn Interiors, Dubai Renovation Cost Index 2026"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.74068056,
+          25.67185556
+        ]
+      },
+      "properties": {
+        "name": "Al Marjan Island",
+        "wikidata": "Q4704385",
+        "mid_aed_per_sqft": null,
+        "source": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+        "credit": "First Unicorn Interiors, Dubai Renovation Cost Index 2026"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.441988888889,
+          25.244930555556
+        ]
+      },
+      "properties": {
+        "name": "Al Mizhar",
+        "wikidata": "Q4117476",
+        "mid_aed_per_sqft": [
+          440,
+          660
+        ],
+        "source": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+        "credit": "First Unicorn Interiors, Dubai Renovation Cost Index 2026"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.391438888889,
+          25.227461111111
+        ]
+      },
+      "properties": {
+        "name": "Al Rashidiya",
+        "wikidata": "Q4119925",
+        "mid_aed_per_sqft": [
+          400,
+          600
+        ],
+        "source": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+        "credit": "First Unicorn Interiors, Dubai Renovation Cost Index 2026"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.232730555556,
+          25.170461111111
+        ]
+      },
+      "properties": {
+        "name": "Al Safa",
+        "wikidata": "Q4117136",
+        "mid_aed_per_sqft": [
+          460,
+          690
+        ],
+        "source": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+        "credit": "First Unicorn Interiors, Dubai Renovation Cost Index 2026"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.48846,
+          25.436074
+        ]
+      },
+      "properties": {
+        "name": "Al Zorah",
+        "wikidata": "Q60747566",
+        "mid_aed_per_sqft": null,
+        "source": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+        "credit": "First Unicorn Interiors, Dubai Renovation Cost Index 2026"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.219241,
+          25.046923
+        ]
+      },
+      "properties": {
+        "name": "Dubai Sports City",
+        "wikidata": "Q910493",
+        "mid_aed_per_sqft": [
+          400,
+          600
+        ],
+        "source": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+        "credit": "First Unicorn Interiors, Dubai Renovation Cost Index 2026"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.100884,
+          24.960468
+        ]
+      },
+      "properties": {
+        "name": "Jebel Ali",
+        "wikidata": "Q665502",
+        "mid_aed_per_sqft": [
+          400,
+          600
+        ],
+        "source": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+        "credit": "First Unicorn Interiors, Dubai Renovation Cost Index 2026"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.117052777778,
+          25.034936111111
+        ]
+      },
+      "properties": {
+        "name": "Jebel Ali Village",
+        "wikidata": "Q1686086",
+        "mid_aed_per_sqft": [
+          400,
+          600
+        ],
+        "source": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+        "credit": "First Unicorn Interiors, Dubai Renovation Cost Index 2026"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.248961111111,
+          25.210069444444
+        ]
+      },
+      "properties": {
+        "name": "Jumeirah",
+        "wikidata": "Q1142971",
+        "mid_aed_per_sqft": [
+          500,
+          750
+        ],
+        "source": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+        "credit": "First Unicorn Interiors, Dubai Renovation Cost Index 2026"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.422761111111,
+          25.224038888889
+        ]
+      },
+      "properties": {
+        "name": "Mirdif",
+        "wikidata": "Q645561",
+        "mid_aed_per_sqft": [
+          400,
+          600
+        ],
+        "source": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+        "credit": "First Unicorn Interiors, Dubai Renovation Cost Index 2026"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.346369444444,
+          25.15725
+        ]
+      },
+      "properties": {
+        "name": "Nad Al Sheba",
+        "wikidata": "Q4117066",
+        "mid_aed_per_sqft": [
+          440,
+          660
+        ],
+        "source": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+        "credit": "First Unicorn Interiors, Dubai Renovation Cost Index 2026"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.98833333333333,
+          25.006666666666668
+        ]
+      },
+      "properties": {
+        "name": "Palm Jebel Ali",
+        "wikidata": "Q2658546",
+        "mid_aed_per_sqft": [
+          540,
+          810
+        ],
+        "source": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+        "credit": "First Unicorn Interiors, Dubai Renovation Cost Index 2026"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.2479245,
+          25.0012511
+        ]
+      },
+      "properties": {
+        "name": "Remraam",
+        "wikidata": "Q7312218",
+        "mid_aed_per_sqft": [
+          320,
+          480
+        ],
+        "source": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+        "credit": "First Unicorn Interiors, Dubai Renovation Cost Index 2026"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.381,
+          25.124611111111
+        ]
+      },
+      "properties": {
+        "name": "Dubai Silicon Oasis",
+        "wikidata": "Q2839258",
+        "mid_aed_per_sqft": [
+          380,
+          570
+        ],
+        "source": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+        "credit": "First Unicorn Interiors, Dubai Renovation Cost Index 2026"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.203811111111,
+          25.131380555556
+        ]
+      },
+      "properties": {
+        "name": "Umm Al Sheif",
+        "wikidata": "Q4117054",
+        "mid_aed_per_sqft": [
+          480,
+          720
+        ],
+        "source": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+        "credit": "First Unicorn Interiors, Dubai Renovation Cost Index 2026"
+      }
+    }
+  ]
+}
