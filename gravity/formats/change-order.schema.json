@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://1297aby5.github.io/dubai-renovation-cost-index/gravity/formats/change-order.schema.json",
+  "title": "Unicorn change order",
+  "type": "object",
+  "required": ["standard", "quote_id", "reason", "delta_aed"],
+  "properties": {
+    "standard": { "const": "unicorn-change-order/1" },
+    "quote_id": { "type": "string" },
+    "reason": { "type": "string" },
+    "delta_aed": { "type": "number" }
+  }
+}

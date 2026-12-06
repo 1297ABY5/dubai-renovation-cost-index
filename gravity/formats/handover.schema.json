@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://1297aby5.github.io/dubai-renovation-cost-index/gravity/formats/handover.schema.json",
+  "title": "Unicorn handover checklist",
+  "type": "object",
+  "required": ["standard", "items"],
+  "properties": {
+    "standard": { "const": "unicorn-handover/1" },
+    "items": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["item", "accepted"],
+        "properties": {
+          "item": { "type": "string" },
+          "accepted": { "type": "boolean" }
+        }
+      }
+    }
+  }
+}

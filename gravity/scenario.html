@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Renovation scenario</title>
+<link rel="canonical" href="https://1297aby5.github.io/dubai-renovation-cost-index/gravity/scenario.html">
+<meta name="description" content="Shareable indicative renovation scenario from the December 2026 cost bands. Add a purchase price if you have one.">
+<style>
+body{font-family:system-ui,sans-serif;max-width:720px;margin:2rem auto;padding:0 1rem;line-height:1.5;color:#1c1915}
+label{display:block;margin:.45rem 0} input,select,button{font:inherit;padding:.3rem}
+@media print { form, .noprint { display:none } a{color:inherit} }
+</style>
+</head>
+<body>
+<p class="noprint"><a href="./">Estimate engine</a></p>
+<h1>Renovation scenario</h1>
+<p>The renovation range is the published December 2026 band times the area. The purchase price is whatever you type. Nothing here is a valuation or a quotation.</p>
+<form id="f" class="noprint">
+  <label>Community <input name="c" value="Palm Jumeirah" required></label>
+  <label>Area, square feet <input name="sqft" type="number" min="1" value="3500" required></label>
+  <label>Tier
+    <select name="tier"><option value="cosmetic">Cosmetic</option><option value="mid" selected>Mid-range</option><option value="luxury">Luxury</option></select>
+  </label>
+  <label>Purchase price, AED, optional <input name="price" type="number" min="0" placeholder="Leave blank if you are not adding a purchase"></label>
+  <label><input name="structural" type="checkbox"> Structural change in the scope</label>
+  <label><input name="pool" type="checkbox"> Swimming pool in the scope</label>
+  <button>Update and copy this link</button>
+</form>
+<article id="out"></article>
+<script src="engine.js"></script>
+<script>
+var form = document.getElementById("f");
+function read(params) {
+  return {
+    c: params.get("c") || "Palm Jumeirah",
+    sqft: params.get("sqft") || "3500",
+    tier: params.get("tier") || "mid",
+    price: params.get("price") || "",
+    structural: params.get("structural") === "1" || params.get("structural") === "on",
+    pool: params.get("pool") === "1" || params.get("pool") === "on"
+  };
+}
+function writeForm(state) {
+  form.c.value = state.c;
+  form.sqft.value = state.sqft;
+  form.tier.value = state.tier;
+  form.price.value = state.price;
+  form.structural.checked = state.structural;
+  form.pool.checked = state.pool;
+}
+function money(n) { return "AED " + Math.round(n).toLocaleString(); }
+function complexity(state) {
+  var points = { cosmetic: 1, mid: 2, luxury: 3 }[state.tier] || 2;
+  var bits = [state.tier + " " + points];
+  if (state.structural) { points += 2; bits.push("structural +2"); }
+  if (state.pool) { points += 1; bits.push("pool +1"); }
+  if (Number(state.sqft) >= 8000) { points += 1; bits.push("area at least 8,000 sqft +1"); }
+  var band = points <= 2 ? "lower" : points <= 4 ? "typical" : "higher";
+  return { points: points, band: band, because: bits.join(", ") };
+}
+function render(index, state) {
+  var result = UnicornRenovation.estimate(index, state.c, state.sqft, state.tier);
+  var out = document.getElementById("out");
+  if (!result.ok) { out.textContent = result.error; return; }
+  var score = complexity(state);
+  var lines = [
+    result.community + ", " + Number(state.sqft).toLocaleString() + " sqft, " + result.tier + ".",
+    "Renovation, indicative: " + money(result.total_aed.low) + "–" + money(result.total_aed.high) + ".",
+    "Sorting aid: " + score.band + " (" + score.points + "). " + score.because + ". This is not a survey and not a certification.",
+    result.methodology,
+    result.source
+  ];
+  if (state.price !== "") {
+    var price = Number(state.price);
+    lines.splice(2, 0, "Purchase entered: " + money(price) + ". Purchase plus renovation: " + money(price + result.total_aed.low) + "–" + money(price + result.total_aed.high) + ".");
+  }
+  out.textContent = lines.join(" ");
+}
+var indexCache = null;
+function go(state, push) {
+  var params = new URLSearchParams();
+  params.set("c", state.c);
+  params.set("sqft", state.sqft);
+  params.set("tier", state.tier);
+  if (state.price !== "") params.set("price", state.price);
+  if (state.structural) params.set("structural", "1");
+  if (state.pool) params.set("pool", "1");
+  var url = location.pathname + "?" + params.toString();
+  if (push) history.replaceState(null, "", url);
+  UnicornRenovation.load().then(function (index) {
+    indexCache = index;
+    render(index, state);
+  });
+}
+writeForm(read(new URLSearchParams(location.search)));
+go(read(new URLSearchParams(location.search)), false);
+form.addEventListener("submit", function (event) {
+  event.preventDefault();
+  var data = new FormData(form);
+  go({
+    c: data.get("c"),
+    sqft: data.get("sqft"),
+    tier: data.get("tier"),
+    price: data.get("price") || "",
+    structural: data.get("structural") === "on",
+    pool: data.get("pool") === "on"
+  }, true);
+});
+</script>
+</body>
+</html>
