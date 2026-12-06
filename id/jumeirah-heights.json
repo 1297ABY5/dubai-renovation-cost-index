@@ -1,0 +1,31 @@
+{
+  "id": "FUI-RCI-2026-jumeirah-heights",
+  "community": "Jumeirah Heights",
+  "vintage": "2026-12",
+  "developer": "Nakheel",
+  "villa_age_years": "13–18",
+  "typical_plot_sqft": "2,500–5,000",
+  "cosmetic_aed_per_sqft": [
+    280,
+    440
+  ],
+  "midrange_aed_per_sqft": [
+    440,
+    660
+  ],
+  "luxury_aed_per_sqft": [
+    660,
+    880
+  ],
+  "full_villa_renovation_aed": [
+    775000,
+    1650000
+  ],
+  "citation": "First Unicorn Interiors. Dubai Renovation Cost Index 2026, Jumeirah Heights. https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+  "source": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "record_url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/jumeirah-heights.html",
+  "data_url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/jumeirah-heights.json",
+  "badge_url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/jumeirah-heights.svg",
+  "community_page": "https://www.firstunicorninteriors.com/areas/jumeirah-heights/"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "FUI-RCI-2026-sobha-hartland",
+  "community": "Sobha Hartland",
+  "vintage": "2026-12",
+  "developer": "Sobha",
+  "villa_age_years": "3–7",
+  "typical_plot_sqft": "4,000–12,000",
+  "cosmetic_aed_per_sqft": [
+    300,
+    480
+  ],
+  "midrange_aed_per_sqft": [
+    480,
+    720
+  ],
+  "luxury_aed_per_sqft": [
+    720,
+    960
+  ],
+  "full_villa_renovation_aed": [
+    850000,
+    1800000
+  ],
+  "citation": "First Unicorn Interiors. Dubai Renovation Cost Index 2026, Sobha Hartland. https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+  "source": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "record_url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/sobha-hartland.html",
+  "data_url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/sobha-hartland.json",
+  "badge_url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/sobha-hartland.svg",
+  "community_page": "https://www.firstunicorninteriors.com/areas/sobha-hartland/"
+}

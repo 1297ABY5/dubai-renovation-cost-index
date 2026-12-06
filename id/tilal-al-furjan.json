@@ -1,0 +1,31 @@
+{
+  "id": "FUI-RCI-2026-tilal-al-furjan",
+  "community": "Tilal Al Furjan",
+  "vintage": "2026-12",
+  "developer": "Nakheel",
+  "villa_age_years": "2–6",
+  "typical_plot_sqft": "4,000–9,000",
+  "cosmetic_aed_per_sqft": [
+    260,
+    420
+  ],
+  "midrange_aed_per_sqft": [
+    420,
+    630
+  ],
+  "luxury_aed_per_sqft": [
+    630,
+    840
+  ],
+  "full_villa_renovation_aed": [
+    725000,
+    1575000
+  ],
+  "citation": "First Unicorn Interiors. Dubai Renovation Cost Index 2026, Tilal Al Furjan. https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+  "source": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "record_url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/tilal-al-furjan.html",
+  "data_url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/tilal-al-furjan.json",
+  "badge_url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/tilal-al-furjan.svg",
+  "community_page": "https://www.firstunicorninteriors.com/areas/tilal-al-furjan/"
+}

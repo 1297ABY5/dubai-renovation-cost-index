@@ -1,0 +1,31 @@
+{
+  "id": "FUI-RCI-2026-villanova",
+  "community": "Villanova",
+  "vintage": "2026-12",
+  "developer": "Dubai Properties",
+  "villa_age_years": "2–7",
+  "typical_plot_sqft": "2,200–5,000",
+  "cosmetic_aed_per_sqft": [
+    220,
+    360
+  ],
+  "midrange_aed_per_sqft": [
+    360,
+    540
+  ],
+  "luxury_aed_per_sqft": [
+    540,
+    720
+  ],
+  "full_villa_renovation_aed": [
+    625000,
+    1350000
+  ],
+  "citation": "First Unicorn Interiors. Dubai Renovation Cost Index 2026, Villanova. https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+  "source": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "record_url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/villanova.html",
+  "data_url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/villanova.json",
+  "badge_url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/villanova.svg",
+  "community_page": "https://www.firstunicorninteriors.com/areas/villanova/"
+}

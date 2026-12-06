@@ -1,0 +1,31 @@
+{
+  "id": "FUI-RCI-2026-nadd-al-hamar",
+  "community": "Nadd Al Hamar",
+  "vintage": "2026-12",
+  "developer": "Private plots / Dubai Municipality",
+  "villa_age_years": "10–22",
+  "typical_plot_sqft": "6,000–15,000",
+  "cosmetic_aed_per_sqft": [
+    250,
+    400
+  ],
+  "midrange_aed_per_sqft": [
+    400,
+    600
+  ],
+  "luxury_aed_per_sqft": [
+    600,
+    800
+  ],
+  "full_villa_renovation_aed": [
+    700000,
+    1500000
+  ],
+  "citation": "First Unicorn Interiors. Dubai Renovation Cost Index 2026, Nadd Al Hamar. https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+  "source": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "record_url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/nadd-al-hamar.html",
+  "data_url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/nadd-al-hamar.json",
+  "badge_url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/nadd-al-hamar.svg",
+  "community_page": "https://www.firstunicorninteriors.com/areas/nadd-al-hamar/"
+}

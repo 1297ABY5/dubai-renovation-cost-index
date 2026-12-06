@@ -1,0 +1,481 @@
+{
+  "vintage": "2026-12",
+  "source": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+  "records": [
+    {
+      "id": "FUI-RCI-2026-palm-jumeirah",
+      "community": "Palm Jumeirah",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/palm-jumeirah.html"
+    },
+    {
+      "id": "FUI-RCI-2026-al-barari",
+      "community": "Al Barari",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/al-barari.html"
+    },
+    {
+      "id": "FUI-RCI-2026-palm-jebel-ali",
+      "community": "Palm Jebel Ali",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/palm-jebel-ali.html"
+    },
+    {
+      "id": "FUI-RCI-2026-pearl-jumeirah",
+      "community": "Pearl Jumeirah",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/pearl-jumeirah.html"
+    },
+    {
+      "id": "FUI-RCI-2026-district-one",
+      "community": "District One",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/district-one.html"
+    },
+    {
+      "id": "FUI-RCI-2026-hattan",
+      "community": "Hattan",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/hattan.html"
+    },
+    {
+      "id": "FUI-RCI-2026-the-oasis",
+      "community": "The Oasis",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/the-oasis.html"
+    },
+    {
+      "id": "FUI-RCI-2026-the-sanctuary-mbr",
+      "community": "The Sanctuary (MBR City)",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/the-sanctuary-mbr.html"
+    },
+    {
+      "id": "FUI-RCI-2026-dubai-islands",
+      "community": "Dubai Islands",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/dubai-islands.html"
+    },
+    {
+      "id": "FUI-RCI-2026-emirates-hills",
+      "community": "Emirates Hills",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/emirates-hills.html"
+    },
+    {
+      "id": "FUI-RCI-2026-jumeirah",
+      "community": "Jumeirah",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/jumeirah.html"
+    },
+    {
+      "id": "FUI-RCI-2026-jumeirah-islands",
+      "community": "Jumeirah Islands",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/jumeirah-islands.html"
+    },
+    {
+      "id": "FUI-RCI-2026-mbr-city",
+      "community": "MBR City",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/mbr-city.html"
+    },
+    {
+      "id": "FUI-RCI-2026-umm-suqeim",
+      "community": "Umm Suqeim",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/umm-suqeim.html"
+    },
+    {
+      "id": "FUI-RCI-2026-jumeirah-golf-estates",
+      "community": "Jumeirah Golf Estates",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/jumeirah-golf-estates.html"
+    },
+    {
+      "id": "FUI-RCI-2026-jumeirah-villas",
+      "community": "Jumeirah Villas",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/jumeirah-villas.html"
+    },
+    {
+      "id": "FUI-RCI-2026-meydan",
+      "community": "Meydan",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/meydan.html"
+    },
+    {
+      "id": "FUI-RCI-2026-sobha-hartland",
+      "community": "Sobha Hartland",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/sobha-hartland.html"
+    },
+    {
+      "id": "FUI-RCI-2026-sobha-hartland-2",
+      "community": "Sobha Hartland 2",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/sobha-hartland-2.html"
+    },
+    {
+      "id": "FUI-RCI-2026-tilal-al-ghaf",
+      "community": "Tilal Al Ghaf",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/tilal-al-ghaf.html"
+    },
+    {
+      "id": "FUI-RCI-2026-umm-al-sheif",
+      "community": "Umm Al Sheif",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/umm-al-sheif.html"
+    },
+    {
+      "id": "FUI-RCI-2026-al-safa",
+      "community": "Al Safa",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/al-safa.html"
+    },
+    {
+      "id": "FUI-RCI-2026-dubai-hills",
+      "community": "Dubai Hills Estate",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/dubai-hills.html"
+    },
+    {
+      "id": "FUI-RCI-2026-jumeirah-park",
+      "community": "Jumeirah Park",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/jumeirah-park.html"
+    },
+    {
+      "id": "FUI-RCI-2026-sobha-elwood",
+      "community": "Sobha Elwood",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/sobha-elwood.html"
+    },
+    {
+      "id": "FUI-RCI-2026-the-lakes",
+      "community": "The Lakes",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/the-lakes.html"
+    },
+    {
+      "id": "FUI-RCI-2026-the-meadows",
+      "community": "The Meadows",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/the-meadows.html"
+    },
+    {
+      "id": "FUI-RCI-2026-al-khawaneej",
+      "community": "Al Khawaneej",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/al-khawaneej.html"
+    },
+    {
+      "id": "FUI-RCI-2026-al-mizhar",
+      "community": "Al Mizhar",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/al-mizhar.html"
+    },
+    {
+      "id": "FUI-RCI-2026-al-wasl",
+      "community": "Al Wasl",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/al-wasl.html"
+    },
+    {
+      "id": "FUI-RCI-2026-business-bay",
+      "community": "Business Bay",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/business-bay.html"
+    },
+    {
+      "id": "FUI-RCI-2026-damac-hills",
+      "community": "DAMAC Hills",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/damac-hills.html"
+    },
+    {
+      "id": "FUI-RCI-2026-dubai-creek-harbour",
+      "community": "Dubai Creek Harbour",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/dubai-creek-harbour.html"
+    },
+    {
+      "id": "FUI-RCI-2026-hadaeq-mbr",
+      "community": "Hadaeq Sheikh Mohammed bin Rashid",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/hadaeq-mbr.html"
+    },
+    {
+      "id": "FUI-RCI-2026-jumeirah-heights",
+      "community": "Jumeirah Heights",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/jumeirah-heights.html"
+    },
+    {
+      "id": "FUI-RCI-2026-nad-al-sheba",
+      "community": "Nad Al Sheba",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/nad-al-sheba.html"
+    },
+    {
+      "id": "FUI-RCI-2026-meadows",
+      "community": "The Meadows",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/meadows.html"
+    },
+    {
+      "id": "FUI-RCI-2026-the-villa",
+      "community": "The Villa",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/the-villa.html"
+    },
+    {
+      "id": "FUI-RCI-2026-the-villa-project",
+      "community": "The Villa",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/the-villa-project.html"
+    },
+    {
+      "id": "FUI-RCI-2026-al-barsha-mirdif",
+      "community": "Al Barsha",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/al-barsha-mirdif.html"
+    },
+    {
+      "id": "FUI-RCI-2026-al-warqaa",
+      "community": "Al Warqaa",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/al-warqaa.html"
+    },
+    {
+      "id": "FUI-RCI-2026-arabian-ranches",
+      "community": "Arabian Ranches",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/arabian-ranches.html"
+    },
+    {
+      "id": "FUI-RCI-2026-arabian-ranches-2",
+      "community": "Arabian Ranches 2",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/arabian-ranches-2.html"
+    },
+    {
+      "id": "FUI-RCI-2026-culture-village",
+      "community": "Culture Village (Jaddaf)",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/culture-village.html"
+    },
+    {
+      "id": "FUI-RCI-2026-expo-city",
+      "community": "Expo City",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/expo-city.html"
+    },
+    {
+      "id": "FUI-RCI-2026-falcon-city",
+      "community": "Falcon City of Wonders",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/falcon-city.html"
+    },
+    {
+      "id": "FUI-RCI-2026-green-community",
+      "community": "Green Community",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/green-community.html"
+    },
+    {
+      "id": "FUI-RCI-2026-the-villa-dubailand",
+      "community": "The Villa",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/the-villa-dubailand.html"
+    },
+    {
+      "id": "FUI-RCI-2026-tilal-al-furjan",
+      "community": "Tilal Al Furjan",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/tilal-al-furjan.html"
+    },
+    {
+      "id": "FUI-RCI-2026-victory-heights",
+      "community": "Victory Heights",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/victory-heights.html"
+    },
+    {
+      "id": "FUI-RCI-2026-al-furjan",
+      "community": "Al Furjan",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/al-furjan.html"
+    },
+    {
+      "id": "FUI-RCI-2026-al-rashidiya",
+      "community": "Al Rashidiya",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/al-rashidiya.html"
+    },
+    {
+      "id": "FUI-RCI-2026-arabian-ranches-3",
+      "community": "Arabian Ranches 3",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/arabian-ranches-3.html"
+    },
+    {
+      "id": "FUI-RCI-2026-dubai-investment-park",
+      "community": "Dubai Investment Park",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/dubai-investment-park.html"
+    },
+    {
+      "id": "FUI-RCI-2026-dubai-sports-city",
+      "community": "Dubai Sports City",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/dubai-sports-city.html"
+    },
+    {
+      "id": "FUI-RCI-2026-dubai-land",
+      "community": "Dubailand",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/dubai-land.html"
+    },
+    {
+      "id": "FUI-RCI-2026-green-community-dip",
+      "community": "Green Community DIP",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/green-community-dip.html"
+    },
+    {
+      "id": "FUI-RCI-2026-jebel-ali",
+      "community": "Jebel Ali",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/jebel-ali.html"
+    },
+    {
+      "id": "FUI-RCI-2026-jebel-ali-village",
+      "community": "Jebel Ali Village",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/jebel-ali-village.html"
+    },
+    {
+      "id": "FUI-RCI-2026-living-legends",
+      "community": "Living Legends",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/living-legends.html"
+    },
+    {
+      "id": "FUI-RCI-2026-mirdif",
+      "community": "Mirdif",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/mirdif.html"
+    },
+    {
+      "id": "FUI-RCI-2026-murooj-al-furjan",
+      "community": "Murooj Al Furjan",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/murooj-al-furjan.html"
+    },
+    {
+      "id": "FUI-RCI-2026-nadd-al-hamar",
+      "community": "Nadd Al Hamar",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/nadd-al-hamar.html"
+    },
+    {
+      "id": "FUI-RCI-2026-springs-meadows",
+      "community": "The Springs",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/springs-meadows.html"
+    },
+    {
+      "id": "FUI-RCI-2026-the-springs",
+      "community": "The Springs",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/the-springs.html"
+    },
+    {
+      "id": "FUI-RCI-2026-sustainable-city",
+      "community": "The Sustainable City",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/sustainable-city.html"
+    },
+    {
+      "id": "FUI-RCI-2026-the-sustainable-city",
+      "community": "The Sustainable City",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/the-sustainable-city.html"
+    },
+    {
+      "id": "FUI-RCI-2026-the-valley",
+      "community": "The Valley",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/the-valley.html"
+    },
+    {
+      "id": "FUI-RCI-2026-al-quoz",
+      "community": "Al Quoz",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/al-quoz.html"
+    },
+    {
+      "id": "FUI-RCI-2026-al-reem",
+      "community": "Al Reem",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/al-reem.html"
+    },
+    {
+      "id": "FUI-RCI-2026-cedre-villas",
+      "community": "Cedre Villas",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/cedre-villas.html"
+    },
+    {
+      "id": "FUI-RCI-2026-damac-islands",
+      "community": "DAMAC Islands",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/damac-islands.html"
+    },
+    {
+      "id": "FUI-RCI-2026-damac-lagoons",
+      "community": "DAMAC Lagoons",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/damac-lagoons.html"
+    },
+    {
+      "id": "FUI-RCI-2026-deira",
+      "community": "Deira",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/deira.html"
+    },
+    {
+      "id": "FUI-RCI-2026-silicon-oasis",
+      "community": "Dubai Silicon Oasis",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/silicon-oasis.html"
+    },
+    {
+      "id": "FUI-RCI-2026-emaar-south",
+      "community": "Emaar South",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/emaar-south.html"
+    },
+    {
+      "id": "FUI-RCI-2026-jvc-jvt",
+      "community": "Jumeirah Village (JVC & JVT)",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/jvc-jvt.html"
+    },
+    {
+      "id": "FUI-RCI-2026-motor-city",
+      "community": "Motor City",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/motor-city.html"
+    },
+    {
+      "id": "FUI-RCI-2026-mudon",
+      "community": "Mudon",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/mudon.html"
+    },
+    {
+      "id": "FUI-RCI-2026-muhaisnah",
+      "community": "Muhaisnah",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/muhaisnah.html"
+    },
+    {
+      "id": "FUI-RCI-2026-the-reem-arabian-ranches",
+      "community": "Reem (Mira)",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/the-reem-arabian-ranches.html"
+    },
+    {
+      "id": "FUI-RCI-2026-reem",
+      "community": "Reem (Mira)",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/reem.html"
+    },
+    {
+      "id": "FUI-RCI-2026-the-heights",
+      "community": "The Heights / Damac",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/the-heights.html"
+    },
+    {
+      "id": "FUI-RCI-2026-wadi-al-safa",
+      "community": "Wadi Al Safa",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/wadi-al-safa.html"
+    },
+    {
+      "id": "FUI-RCI-2026-al-warqa",
+      "community": "Al Warqa",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/al-warqa.html"
+    },
+    {
+      "id": "FUI-RCI-2026-damac-hills-2",
+      "community": "DAMAC Hills 2",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/damac-hills-2.html"
+    },
+    {
+      "id": "FUI-RCI-2026-dubai-south",
+      "community": "Dubai South",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/dubai-south.html"
+    },
+    {
+      "id": "FUI-RCI-2026-mira",
+      "community": "Mira",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/mira.html"
+    },
+    {
+      "id": "FUI-RCI-2026-mira-oasis",
+      "community": "Mira Oasis",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/mira-oasis.html"
+    },
+    {
+      "id": "FUI-RCI-2026-villanova",
+      "community": "Villanova",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/villanova.html"
+    },
+    {
+      "id": "FUI-RCI-2026-mudon-al-ranim",
+      "community": "Mudon Al Ranim",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/mudon-al-ranim.html"
+    },
+    {
+      "id": "FUI-RCI-2026-rukan",
+      "community": "Rukan",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/rukan.html"
+    },
+    {
+      "id": "FUI-RCI-2026-serena",
+      "community": "Serena",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/serena.html"
+    },
+    {
+      "id": "FUI-RCI-2026-town-square",
+      "community": "Town Square",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/town-square.html"
+    },
+    {
+      "id": "FUI-RCI-2026-remraam",
+      "community": "Remraam",
+      "url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/remraam.html"
+    }
+  ]
+}

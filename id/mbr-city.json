@@ -1,0 +1,31 @@
+{
+  "id": "FUI-RCI-2026-mbr-city",
+  "community": "MBR City",
+  "vintage": "2026-12",
+  "developer": "Meydan / Sobha",
+  "villa_age_years": "2–7",
+  "typical_plot_sqft": "5,000–20,000",
+  "cosmetic_aed_per_sqft": [
+    310,
+    500
+  ],
+  "midrange_aed_per_sqft": [
+    500,
+    750
+  ],
+  "luxury_aed_per_sqft": [
+    750,
+    1000
+  ],
+  "full_villa_renovation_aed": [
+    875000,
+    1875000
+  ],
+  "citation": "First Unicorn Interiors. Dubai Renovation Cost Index 2026, MBR City. https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+  "source": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "record_url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/mbr-city.html",
+  "data_url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/mbr-city.json",
+  "badge_url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/mbr-city.svg",
+  "community_page": "https://www.firstunicorninteriors.com/areas/mbr-city/"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "FUI-RCI-2026-business-bay",
+  "community": "Business Bay",
+  "vintage": "2026-12",
+  "developer": "Dubai Properties / multiple",
+  "villa_age_years": "5–15",
+  "typical_plot_sqft": "800–4,000",
+  "cosmetic_aed_per_sqft": [
+    280,
+    440
+  ],
+  "midrange_aed_per_sqft": [
+    440,
+    660
+  ],
+  "luxury_aed_per_sqft": [
+    660,
+    880
+  ],
+  "full_villa_renovation_aed": [
+    775000,
+    1650000
+  ],
+  "citation": "First Unicorn Interiors. Dubai Renovation Cost Index 2026, Business Bay. https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+  "source": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "record_url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/business-bay.html",
+  "data_url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/business-bay.json",
+  "badge_url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/business-bay.svg",
+  "community_page": "https://www.firstunicorninteriors.com/areas/business-bay/"
+}

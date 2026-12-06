@@ -1,0 +1,31 @@
+{
+  "id": "FUI-RCI-2026-palm-jumeirah",
+  "community": "Palm Jumeirah",
+  "vintage": "2026-12",
+  "developer": "Nakheel",
+  "villa_age_years": "14–18",
+  "typical_plot_sqft": "5,000–14,000",
+  "cosmetic_aed_per_sqft": [
+    350,
+    560
+  ],
+  "midrange_aed_per_sqft": [
+    560,
+    840
+  ],
+  "luxury_aed_per_sqft": [
+    840,
+    1120
+  ],
+  "full_villa_renovation_aed": [
+    975000,
+    2100000
+  ],
+  "citation": "First Unicorn Interiors. Dubai Renovation Cost Index 2026, Palm Jumeirah. https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+  "source": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "record_url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/palm-jumeirah.html",
+  "data_url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/palm-jumeirah.json",
+  "badge_url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/palm-jumeirah.svg",
+  "community_page": "https://www.firstunicorninteriors.com/areas/palm-jumeirah/"
+}

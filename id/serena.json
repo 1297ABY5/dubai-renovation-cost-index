@@ -1,0 +1,31 @@
+{
+  "id": "FUI-RCI-2026-serena",
+  "community": "Serena",
+  "vintage": "2026-12",
+  "developer": "Dubai Properties",
+  "villa_age_years": "4–9",
+  "typical_plot_sqft": "1,800–3,800",
+  "cosmetic_aed_per_sqft": [
+    210,
+    340
+  ],
+  "midrange_aed_per_sqft": [
+    340,
+    510
+  ],
+  "luxury_aed_per_sqft": [
+    510,
+    680
+  ],
+  "full_villa_renovation_aed": [
+    600000,
+    1275000
+  ],
+  "citation": "First Unicorn Interiors. Dubai Renovation Cost Index 2026, Serena. https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+  "source": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "record_url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/serena.html",
+  "data_url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/serena.json",
+  "badge_url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/serena.svg",
+  "community_page": "https://www.firstunicorninteriors.com/areas/serena/"
+}

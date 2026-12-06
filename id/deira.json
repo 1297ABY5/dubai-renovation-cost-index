@@ -1,0 +1,31 @@
+{
+  "id": "FUI-RCI-2026-deira",
+  "community": "Deira",
+  "vintage": "2026-12",
+  "developer": "Private plots / Dubai Municipality",
+  "villa_age_years": "20–40",
+  "typical_plot_sqft": "4,000–12,000",
+  "cosmetic_aed_per_sqft": [
+    240,
+    380
+  ],
+  "midrange_aed_per_sqft": [
+    380,
+    570
+  ],
+  "luxury_aed_per_sqft": [
+    570,
+    760
+  ],
+  "full_villa_renovation_aed": [
+    675000,
+    1425000
+  ],
+  "citation": "First Unicorn Interiors. Dubai Renovation Cost Index 2026, Deira. https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+  "source": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "record_url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/deira.html",
+  "data_url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/deira.json",
+  "badge_url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/deira.svg",
+  "community_page": "https://www.firstunicorninteriors.com/areas/deira/"
+}

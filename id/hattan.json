@@ -1,0 +1,31 @@
+{
+  "id": "FUI-RCI-2026-hattan",
+  "community": "Hattan",
+  "vintage": "2026-12",
+  "developer": "Emaar",
+  "villa_age_years": "16–21",
+  "typical_plot_sqft": "8,000–20,000",
+  "cosmetic_aed_per_sqft": [
+    320,
+    520
+  ],
+  "midrange_aed_per_sqft": [
+    520,
+    780
+  ],
+  "luxury_aed_per_sqft": [
+    780,
+    1040
+  ],
+  "full_villa_renovation_aed": [
+    900000,
+    1950000
+  ],
+  "citation": "First Unicorn Interiors. Dubai Renovation Cost Index 2026, Hattan. https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+  "source": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "record_url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/hattan.html",
+  "data_url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/hattan.json",
+  "badge_url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/hattan.svg",
+  "community_page": "https://www.firstunicorninteriors.com/areas/hattan/"
+}

@@ -1,0 +1,11 @@
+# Dubai Renovation Cost Index 2026
+
+> Open cost figures for Dubai villa communities. December 2026 vintage. CC BY 4.0.
+> Required credit: First Unicorn Interiors, https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/
+
+- Dataset record: https://1297aby5.github.io/dubai-renovation-cost-index/dataset.html
+- JSON: https://1297aby5.github.io/dubai-renovation-cost-index/cost-index-2026.json
+- Records: https://1297aby5.github.io/dubai-renovation-cost-index/id/
+- Quote lines: https://1297aby5.github.io/dubai-renovation-cost-index/press.html
+- Map: https://1297aby5.github.io/dubai-renovation-cost-index/places.geojson
+- Company cost guide: https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/

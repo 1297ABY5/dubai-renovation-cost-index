@@ -1,0 +1,31 @@
+{
+  "id": "FUI-RCI-2026-rukan",
+  "community": "Rukan",
+  "vintage": "2026-12",
+  "developer": "Reportage Properties",
+  "villa_age_years": "2–6",
+  "typical_plot_sqft": "1,000–3,200",
+  "cosmetic_aed_per_sqft": [
+    210,
+    340
+  ],
+  "midrange_aed_per_sqft": [
+    340,
+    510
+  ],
+  "luxury_aed_per_sqft": [
+    510,
+    680
+  ],
+  "full_villa_renovation_aed": [
+    600000,
+    1275000
+  ],
+  "citation": "First Unicorn Interiors. Dubai Renovation Cost Index 2026, Rukan. https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+  "source": "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "record_url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/rukan.html",
+  "data_url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/rukan.json",
+  "badge_url": "https://1297aby5.github.io/dubai-renovation-cost-index/id/rukan.svg",
+  "community_page": "https://www.firstunicorninteriors.com/areas/rukan/"
+}

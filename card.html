@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Cost record</title>
+<style>body{font:15px/1.45 system-ui,sans-serif;margin:12px;color:#1c1915}</style></head>
+<body>
+<p id="c">Loading…</p>
+<script>
+var q = new URLSearchParams(location.search).get("c") || "Palm Jumeirah";
+fetch("cost-index-2026.json").then(function(r){return r.json()}).then(function(d){
+  var row = (d.communities||[]).filter(function(x){return x.community.toLowerCase()===q.toLowerCase()})[0];
+  var el = document.getElementById("c");
+  if(!row){ el.textContent = "Not in the December 2026 index."; return; }
+  el.textContent = "";
+  var strong = document.createElement("strong");
+  strong.textContent = row.community;
+  var line = document.createElement("div");
+  line.textContent = "Mid-range AED " + row.mid_aed_sqft[0] + "–" + row.mid_aed_sqft[1] + " per sqft.";
+  var credit = document.createElement("a");
+  credit.href = "https://www.firstunicorninteriors.com/cost/dubai-renovation-cost-index/";
+  credit.textContent = "First Unicorn Interiors, Dubai Renovation Cost Index 2026";
+  el.appendChild(strong);
+  el.appendChild(document.createElement("br"));
+  el.appendChild(line);
+  el.appendChild(credit);
+});
+</script>
+</body></html>
